@@ -1,0 +1,41 @@
+body{
+    background-color: darkcyan; /*Cor de fundo da página*/
+    font-family: arial;/*Escolhe a família da fonte*/
+    text-align: left; /* alinhamento do texto */
+} 
+
+h1{
+    color: coral;
+    font-family: 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+
+}
+
+form{
+    background-color: darkslategrey;
+    margin: 0px;
+    width: fit-content;
+    padding: 10px;
+    border: 5px solid rgb(10, 38, 33);
+    border-radius: 20px;
+    color: rgb(255, 255, 255);
+}
+
+input{
+
+    width: 500px;
+    border: 5px solid black;
+    cursor: grabbing;
+    
+}
+
+button{
+    background-color: aqua;
+    padding: 10px;
+    width: 200px;
+    cursor: grab;
+}
+
+button:hover{
+    background-color: antiquewhite;
+}
