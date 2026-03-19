@@ -1,0 +1,25 @@
+body{
+    background-color:rgb(254, 208, 80);
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+}
+
+h2{
+    text-align: left;
+    margin: auto 100px;
+}
+p{
+    margin:  50px auto;
+    border: 3px solid black;
+    box-shadow:5px 5px 200px red;
+    width: 35%;
+    text-align: center;
+}
+img{
+   border: 3px solid black
+   ;
+   padding: 20px;
+}
